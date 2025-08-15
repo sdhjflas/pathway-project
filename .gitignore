@@ -1,15 +1,32 @@
-# Python
-venv/
-__pycache__/
+# Python bytecode
+**/__pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# OS/editor
+# Virtual environments (anywhere in the repo)
+**/venv/
+**/env/
+**/.env/
+
+# OS files
 .DS_Store
 Thumbs.db
+
+# VS Code settings
 .vscode/
 
-# Logs & env
+# Logs
 *.log
+
+# SQLite / local DB files
+*.sqlite3
+*.db
+
+# Environment variables file
 .env
+
+# Backup files
+*.bak
+*.swp
+*.swo
