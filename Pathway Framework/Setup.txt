@@ -1,0 +1,45 @@
+# Make code directory
+mkdir pathway
+
+# Move into that directory
+cd pathway
+
+
+# Create a virtual environment
+python -m venv venv
+
+
+# Activate the virtual environment
+venv\Scripts\activate
+(You’ll see (venv) in your prompt.)
+
+
+# Install Flask and MySQL connector
+pip install flask pymysql
+
+
+
+
+
+
+# Move to the code directory
+cd pathway
+
+
+# Activate the virtual environment
+venv\Scripts\activate
+(You’ll see (venv) in your prompt.)
+
+
+# Write code
+...
+
+
+# Run code
+python app.py
+
+
+
+# Setup git ignore
+For the "venv" directory
+For all "__pycache__" directory's

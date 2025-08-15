@@ -1,0 +1,32 @@
+# Install Python
+https://www.python.org/downloads/windows/
+
+Choose "Use admin privileges when installing py.exe"
+and "Add Python to PATH" options.
+
+Click "Install Now"
+
+After installation, Click "Disable path length limit" to avoid issues with long paths.
+
+
+
+
+
+# Install MySQL
+https://dev.mysql.com/downloads/installer/
+
+Choose "Full" setup type.
+
+When you reach Type and Networking, choose "Development Computer".
+For "Connectivity", choose "Use TCP/IP" and leave the port as default (3306).
+
+When you reach "Authentication Method", choose "Use Legacy Authentication Method".
+
+When you reach "Accounts and Roles", set the root password.
+Then click "Add User" and create a new user with:
+User Name: admin
+Host: localhost
+Role: DB Admin
+Password: adminmysqlpassword
+
+Skip Router
